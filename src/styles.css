@@ -31,6 +31,7 @@ li:has([aria-expanded=true]) .more { grid-template-rows: 1fr; visibility: visibl
 .more img { display: none; width: 100%; height: auto; border-radius: 6px; margin-bottom: 22px; }
 .flat #scene { display: none; }
 .flat .more img { display: block; }
+@media (min-width: 861px) { .flat .more img { position: fixed; top: 50%; right: 4vw; width: 44vw; margin: 0; transform: translateY(-50%); } }
 @media (max-width: 860px) {
   #scene { position: relative; display: block; width: 100%; height: 46svh; min-height: 300px; }
   main { width: auto; min-height: 0; padding: 0 22px 40px; gap: 26px; }
